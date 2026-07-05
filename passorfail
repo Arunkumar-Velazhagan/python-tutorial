@@ -1,0 +1,9 @@
+def passorfail(a):
+    if(a>=35):
+        print("you are pass")
+    elif(36<50):
+        print("You are average")
+    elif(50<=100):
+        print("you are good excellent")    
+a=int(input("Enter a number:"))    
+passorfail(a)       
